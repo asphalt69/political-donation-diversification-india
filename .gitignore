@@ -1,0 +1,9 @@
+# Raw inputs are obtained from the original data providers.
+raw/
+*.zip
+*.dta
+*.log
+*.gph
+*.tmp
+__pycache__/
+.DS_Store

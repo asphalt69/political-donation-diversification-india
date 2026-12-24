@@ -1,0 +1,8 @@
+state_code,state,event_month,event_type,before,after,source
+29,Karnataka,2019-07,coalition_collapse,JD(S)-INC,BJP,https://indianexpress.com/article/india/maharashtra-turmoil-floor-tests-outcomes-in-other-states-since-2019-7989271/lite/
+23,Madhya Pradesh,2020-03,coalition_collapse,INC,BJP,https://indianexpress.com/article/india/maharashtra-turmoil-floor-tests-outcomes-in-other-states-since-2019-7989271/lite/
+34,Puducherry,2021-02,coalition_collapse,INC,President rule,https://infographics.politypolicy.com/g/bjp-vs-congress-repeat-governments-states-2014-to-2026
+27,Maharashtra,2022-06,coalition_collapse,MVA,BJP-Shiv Sena Shinde,https://prsindia.org/files/legislature/legislature_state_vital_stats_/Functioning-14th_MH_Assembly.pdf
+10,Bihar,2022-08,coalition_switch,JD(U)-BJP,JD(U)-RJD,https://www.fijitimes.com.fj/modis-party-loses-crucial-indian-state-after-ally-switches-sides/
+27,Maharashtra,2023-07,coalition_expansion,BJP-Shiv Sena Shinde,BJP-Shiv Sena Shinde-NCP Ajit,https://prsindia.org/files/legislature/legislature_state_vital_stats_/Functioning-14th_MH_Assembly.pdf
+10,Bihar,2024-01,coalition_switch,JD(U)-RJD,JD(U)-BJP,https://www.arabnews.pk/world/indias-united-opposition-faces-major-setback-2449466
